@@ -12,13 +12,9 @@ In the following tutorial, replace "user01" by your own username.
 
 > sudo aptitude install -R g++-multilib
 
-> sudo apt-get install mercurial
-
-> sudo apt-get install subversion
-
 ***
-**2) Then I went to /opt/ and downloaded the latest development release of mingw with this command:**
-> hg clone http://hg.savannah.nongnu.org/hgweb/mingw-cross-env mingw
+**2) Then I went to /opt/ and downloaded the latest release of mxe with this command:**
+> sudo git clone -b stable https://github.com/mxe/mxe.git mingw
 
 (and a "/opt/mingw" folder has been created)
 
