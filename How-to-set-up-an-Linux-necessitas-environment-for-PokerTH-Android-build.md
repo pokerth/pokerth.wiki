@@ -4,22 +4,21 @@ See: [necessitas SDK install wiki](http://community.kde.org/Necessitas/InstallSD
 ## Install cmoss
 `git clone git://github.com/lotodore/cmoss.git`
 
-in build-droid/ die build-all.sh editieren: diese Zeilen ändern:  
+edit the file build-all.sh in build-droid/  
 `ANDROID_API_LEVEL="8"
 ARM_TARGET="armv5"`
 
-die Zeilen (bzw. Skriptaufrufe) UNTERHALB von  
+remove the lines BELOW:  
 `# Build tinyxml  
 ${TOPDIR}/build-droid/build-tinyxml.sh > "${LOGPATH}-tinyxml.log"`
 
-bis 
+to `# Remove junk`
 
-`# Remove junk` entfernen  
-
-Dann:  
+After this do:  
 `./build-all.sh /your/path/to/necessitas/android-ndk-r6b/`  
-und dann unter cmoss/bin/droid/lib/armv5  
-`rm -f *.so
+
+Next step in cmoss/bin/droid/lib/armv5  
+`rm -f *.so  
 rm -f *.la`
 
 ## qmake command additions for Android build
