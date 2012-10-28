@@ -8,10 +8,10 @@ diese Zeilen ändern:
 ANDROID_API_LEVEL="8"
 ARM_TARGET="armv5"
 die Zeilen (bzw. Skriptaufrufe) UNTERHALB von
-# Build tinyxml
-${TOPDIR}/build-droid/build-tinyxml.sh > "${LOGPATH}-tinyxml.log"
+´# Build tinyxml
+${TOPDIR}/build-droid/build-tinyxml.sh > "${LOGPATH}-tinyxml.log"´
 
-bis # Remove junk
+bis ´# Remove junk´
 entfernen (sind broken leider, weil der maintainer immer nur unter mac
 testet)
 Dann:
