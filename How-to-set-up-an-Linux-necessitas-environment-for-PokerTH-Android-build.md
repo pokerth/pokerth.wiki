@@ -8,23 +8,22 @@ edit the file build-all.sh in build-droid/
 ```
 ANDROID_API_LEVEL="8"  
 ARM_TARGET="armv5"
-```  
-
+```
 remove the lines BELOW:  
 ```
 # Build tinyxml  
 ${TOPDIR}/build-droid/build-tinyxml.sh > "${LOGPATH}-tinyxml.log"
 ```
-
 to `# Remove junk`
 
 After this do:  
 `./build-all.sh /your/path/to/necessitas/android-ndk-r6b/`  
 
 Next step in cmoss/bin/droid/lib/armv5  
-`rm -f *.so`
-`rm -f *.la`
-
+```
+rm -f *.so
+rm -f *.la
+```
 
 ## check out pokerth sources
 git clone https://github.com/pokerth/pokerth.git pokerth-android-src/
