@@ -11,11 +11,9 @@ die Zeilen (bzw. Skriptaufrufe) UNTERHALB von
 ´# Build tinyxml
 ${TOPDIR}/build-droid/build-tinyxml.sh > "${LOGPATH}-tinyxml.log"´
 
-bis ´# Remove junk´
-entfernen (sind broken leider, weil der maintainer immer nur unter mac
-testet)
-Dann:
-./build-all.sh /home/lothar/necessitas/android-ndk-r6b/
+bis ´# Remove junk´ entfernen (sind broken leider, weil der maintainer immer nur unter mac
+testet) Dann:
+./build-all.sh /your/path/to/necessitas/android-ndk-r6b/
 (mit eurem necessitas pfad)
 und dann unter cmoss/bin/droid/lib/armv5
 rm -f *.so
