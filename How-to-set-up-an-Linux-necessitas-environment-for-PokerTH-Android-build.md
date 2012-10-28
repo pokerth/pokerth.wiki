@@ -6,6 +6,7 @@ See: [necessitas SDK install wiki](http://community.kde.org/Necessitas/InstallSD
 
 edit the file build-all.sh in build-droid/  
 `ANDROID_API_LEVEL="8"  
+
 ARM_TARGET="armv5"`  
 
 remove the lines BELOW:  
