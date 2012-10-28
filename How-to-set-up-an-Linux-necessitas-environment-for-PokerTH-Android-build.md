@@ -5,7 +5,7 @@ See: [necessitas SDK install wiki](http://community.kde.org/Necessitas/InstallSD
 `git clone git://github.com/lotodore/cmoss.git`
 
 edit the file build-all.sh in build-droid/  
-`    ANDROID_API_LEVEL="8"  
+    `ANDROID_API_LEVEL="8"  
     ARM_TARGET="armv5"`  
 
 remove the lines BELOW:  
