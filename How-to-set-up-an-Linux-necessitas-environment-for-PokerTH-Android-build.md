@@ -18,8 +18,12 @@ After this do:
 `./build-all.sh /your/path/to/necessitas/android-ndk-r6b/`  
 
 Next step in cmoss/bin/droid/lib/armv5  
-`rm -f *.so  
-rm -f *.la`
+`rm -f *.so`
+`rm -f *.la`
+
+
+## check out pokerth sources
+git clone https://github.com/pokerth/pokerth.git pokerth-android-src/
 
 ## qmake command additions for Android build
 CONFIG+=gui_800x480 PREFIX+=/your/path/to/necessitas/cmoss/bin/droid
