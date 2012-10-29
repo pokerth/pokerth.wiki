@@ -1,0 +1,1 @@
+Here you can find some howto's which would be useful when start developing PokerTH
