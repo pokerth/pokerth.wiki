@@ -18,6 +18,7 @@ up to `# Remove junk`
 
 After this do:  
 `./build-all.sh /your/path/to/necessitas/android-ndk-r6b/`  
+(At the end of the script, there will be a link error, but it should say '**** Android c/c++ open source build completed ****')
 
 Next step in cmoss/bin/droid/lib/armv5  
 ```
