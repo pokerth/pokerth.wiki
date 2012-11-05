@@ -11,10 +11,10 @@ ARM_TARGET="armv5"
 ```
 remove the lines BELOW:  
 ```
-# Build tinyxml  
-${TOPDIR}/build-droid/build-tinyxml.sh > "${LOGPATH}-tinyxml.log"
+# Build protobuf
+${TOPDIR}/build-droid/build-protobuf.sh > "${LOGPATH}-protobuf.log"
 ```
-to `# Remove junk`
+up to `# Remove junk`
 
 After this do:  
 `./build-all.sh /your/path/to/necessitas/android-ndk-r6b/`  
