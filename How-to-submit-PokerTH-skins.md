@@ -1,1 +1,0 @@
-One way to submit a PokerTH skin is to host the skin files (e.g. @ deviantart.com) and email them to doitux.
