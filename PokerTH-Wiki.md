@@ -1,1 +1,0 @@
-Please help us to build up a new PokerTH Wiki here.
