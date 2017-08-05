@@ -1,1 +1,1 @@
-Welcome to the pokerth wiki!
+Welcome to the PokerTH wiki!
