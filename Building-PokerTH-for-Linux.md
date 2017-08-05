@@ -1,4 +1,3 @@
-# Build PokerTH for Linux 
 It should compile with: 
 * Compiler: CGG 4.8+, 5.x, 6.x (* KNOWN BUGS) 
 * Mode: c++98 (** KNOWS BUGS), c++11 
