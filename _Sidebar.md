@@ -1,0 +1,7 @@
+* [Home](https://github.com/albmed/pokerth/wiki)
+* [Building PokerTH](https://github.com/albmed/pokerth/wiki/Building-PokerTH)
+    * [Linux](https://github.com/albmed/pokerth/wiki/Linux)
+    * [Windows](https://github.com/albmed/pokerth/wiki/Windows)
+    * [Android](https://github.com/albmed/pokerth/wiki/Android)
+    * [MacOS](https://github.com/albmed/pokerth/wiki/MacOS)
+* [Running server](https://github.com/albmed/pokerth/wiki/Running-Server)
