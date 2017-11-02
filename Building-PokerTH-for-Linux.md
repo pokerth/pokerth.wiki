@@ -57,15 +57,6 @@ $ make
 ```
 Binary is left in (./pokerth) 
 
-----
-... but only if you're lucky. Everybody else gets:
-
-from src/db/common/serverdbcallback.cpp:32:
-/usr/include/c++/7.2.0/cstdlib:75:15: fatal error: stdlib.h: No such file or directory
-#include_next <stdlib.h>
-
-----
-
 ## Options (for qmake)
 * if development libraries are not in /usr (default) add: `PREFIX="/path_to_libraries" (ie: PREFIX="/usr/local")`
 * if an specific compiler has to be set: `QMAKE_CC="C compiler" QMAKE_CXX="C++ compiler" (ie: QMAKE_CC="/usr/bin/gcc-5" QMAKE_CXX="/usr/bin/g++-5")`
