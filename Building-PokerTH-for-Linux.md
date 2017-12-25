@@ -31,16 +31,10 @@ Runtime libraries are not enough to compile. Development packages are mandatory 
 * libmysql++, for official server
 
 ## Get code 
-For now, it's in my repo: https://github.com/albmed/pokerth/tree/stable
-Two ways to get code: 
 
-1. Clone repo from git and switch to stable branch:     
-    ```
-    $ git clone https://github.com/albmed/pokerth.git pokerth-1.1.2-alpha-rc1
-    $ cd pokerth-1.1.2-alpha-rc1
-    $ git checkout stable
-    ```
-2. Get version source code: https://github.com/albmed/pokerth/archive/v1.1.2-alpha-rc1.tar.gz
+    $ git clone https://github.com/pokerth/pokerth.git
+    $ cd pokerth
+    $ git checkout stable ## don't miss to switch to stable version
 
 ## Compilation 
 ### Server (official): 
