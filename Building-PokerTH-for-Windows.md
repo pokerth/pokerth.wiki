@@ -39,7 +39,7 @@ $ git clone https://github.com/mxe/mxe.git mingw ## ./mingw folder created
 $ cd mingw
 $ sudo make gcc 
 $ sudo make qt ## takes a long time, over 1h 
-$ sudo make qt5 ## if you are going to build with QT5. It takes ever more time than qt. Be patient xD 
+$ sudo make qt5 ## optional, if you are going to build with QT5. It takes ever more time than qt. Be patient xD 
 $ sudo make boost
 $ sudo make curl
 $ sudo make libgsasl
