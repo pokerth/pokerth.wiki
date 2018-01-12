@@ -54,7 +54,7 @@ Remarks:
 * By default, above command will only build 32-bit static version of each package. To build 64-bit version or shared ones, check MXE documentation.   
 As an example, to build both 32-bit & 64-bit static packages, edit file `settings.mk` and add/modify `MXE_TARGETS` variable this way: `MXE_TARGETS := i686-w64-mingw32.static x86_64-w64-mingw32.static`
 * To write in `/opt` you'll usually need a root account or use `sudo` command. 
-* `sudo` does not preserve environment variables. So, if you are behind an http proxy above commands will not work. You might either force sudo to preserve environment variables (such has `http_proxy`), using `sudo -E make [...]`, or just set variable within sudo command: `sudo http_proxy=$http_proxy make [...]`. 
+* `sudo` does not preserve environment variables. So, if you are behind an http proxy above commands will not work. You might either force sudo to preserve environment variables (such as `http_proxy`), using `sudo -E make [...]`, or just set variable within sudo command: `sudo http_proxy=$http_proxy make [...]`. 
 
 ## Get code
 Same as version for [Linux](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux#get-code)
