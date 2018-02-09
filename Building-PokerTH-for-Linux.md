@@ -1,5 +1,5 @@
 It should compile with: 
-* Compiler: GCC 4.8+, 5.x, 6.x (see * KNOWN BUGS), 7.X (see * KNOWN BUGS) 
+* Compiler: GCC 4.8+, 5.x, 6.x (see [* KNOWN BUGS](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux/_edit#known-bugs)), 7.X (see [* KNOWN BUGS](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux/_edit#known-bugs)) 
 * Mode: c++98, c++11 
 * QT: 4.x (>= 4.8), 5.x 
 
@@ -21,7 +21,9 @@ Runtime libraries are not enough to compile. Development packages are mandatory 
     - boost-random
     - boost-chrono (if compiled with c++98 mode)
 
-    Remark: if compiled with boost 1.65+, see ** KNOWN BUGS, if compiled with boost 1.66+ see *** KNOWN BUGS
+    Remarks for boost library: 
+    - if compiled with boost 1.65+, see [** KNOWN BUGS](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux/_edit#known-bugs) 
+    - if compiled with boost 1.66+ see [*** KNOWN BUGS](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux/_edit#known-bugs)
 
 * libcurl4-gnutls
 * libtinyxml
@@ -64,4 +66,4 @@ Binary is left in (./pokerth)
 ## KNOWN BUGS 
 * (*) if compiled with GCC 6.x (or above) and QT 5, need to add `QMAKE_CFLAGS_ISYSTEM=""` to qmake command (It seems it's a QT bug: https://bugreports.qt.io/browse/QTBUG-53375)
 * (**) if compiled with boost 1.65+, you must qualify call to `advance` function with `std::` in `gametableimpl.cpp`. See https://github.com/pokerth/pokerth/issues/338 
-* (**) if compiled with boost 1.66+, `non_blocking_io` has been removed. See https://github.com/pokerth/pokerth/issues/338, to correct it. 
+* (***) if compiled with boost 1.66+, `non_blocking_io` has been removed. See https://github.com/pokerth/pokerth/issues/338, to correct it. 
