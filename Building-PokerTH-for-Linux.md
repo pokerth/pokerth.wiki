@@ -1,9 +1,9 @@
 It should compile with: 
-* Compiler: GCC 4.8+, 5.x, 6.x (* KNOWN BUGS) 
-* Mode: c++98 (** KNOWS BUGS), c++11 
+* Compiler: GCC 4.8+, 5.x, 6.x (see * KNOWN BUGS), 7.X (see * KNOWN BUGS) 
+* Mode: c++98, c++11 
 * QT: 4.x (>= 4.8), 5.x 
 
-Remark: It's not been fully tested with GCC 7.x (see *** KNOWN BUGS)
+Remark: It's not been fully tested with GCC 7.x, although it should work.  
 
 ## Requirements
 The following DEVELOPMENT packages are required to compile the server. 
@@ -21,7 +21,7 @@ Runtime libraries are not enough to compile. Development packages are mandatory 
     - boost-random
     - boost-chrono (if compiled with c++98 mode)
 
-    Remark: if compiled with boost 1.66+, see **** KNOWN BUGS
+    Remark: if compiled with boost 1.65+, see ** KNOWN BUGS, if compiled with boost 1.66+ see *** KNOWN BUGS
 
 * libcurl4-gnutls
 * libtinyxml
@@ -63,8 +63,5 @@ Binary is left in (./pokerth)
   
 ## KNOWN BUGS 
 * (*) if compiled with GCC 6.x (or above) and QT 5, need to add `QMAKE_CFLAGS_ISYSTEM=""` to qmake command (It seems it's a QT bug: https://bugreports.qt.io/browse/QTBUG-53375)
-* (**) if Makefile is generated with Qt 4.x and compiler uses c++98 mode (default for GCC 4.8+ and 5.X), lboost_chrono is needed in pokerth_server.pro (server version) and pokerth_game.pro (client version). 
-This is because websockets >= 0.5 needs a chrono library. Since c++98 does not have std::chrono, it uses boost::chono     
-This shouldn't be an issue anymore. Please, report if it fails. 
-* (***) if compiled with GCC 7.X, you must qualify call to `advance` function with `std::` in `gametableimpl.cpp`. See https://github.com/pokerth/pokerth/issues/338 
-* (****) if compiled with boost 1.66 (or above), `non_blocking_io` has been removed. See https://github.com/pokerth/pokerth/issues/338, to correct it. 
+* (**) if compiled with boost 1.65+, you must qualify call to `advance` function with `std::` in `gametableimpl.cpp`. See https://github.com/pokerth/pokerth/issues/338 
+* (**) if compiled with boost 1.66+, `non_blocking_io` has been removed. See https://github.com/pokerth/pokerth/issues/338, to correct it. 
