@@ -3,7 +3,7 @@ It should compile with:
 * Mode: c++98, c++11 
 * QT: 4.x (>= 4.8), 5.x 
 
-Remark: It's not been fully tested with GCC 7.x, although it should work.  
+Remark: It's not been fully tested with GCC 7.x, although it should work. It's also not tested with GCC 8.x, but it seems to work. 
 
 ## Requirements
 The following DEVELOPMENT packages are required to compile the server. 
@@ -22,22 +22,18 @@ Runtime libraries are not enough to compile. Development packages are mandatory 
     - boost-chrono (if compiled with c++98 mode)
 
     Remarks for boost library: 
-    - if compiled with boost 1.65+, see [** KNOWN BUGS](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux/_edit#known-bugs) 
-    - if compiled with boost 1.66+ see [*** KNOWN BUGS](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux/_edit#known-bugs)
+    - if compiled with boost 1.70+, see [*** KNOWN BUGS](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux/_edit#known-bugs) 
 
 * libcurl4-gnutls
 * libtinyxml
 * libircclient
 * libgsasl (at least 1.4)
 * libsqlite3
-* libgcrypt (should already be there as dependency to the previous libs)
+* libgcrypt (should already be there as dependency to the previous libs),  or OpenSSL (see [** KNOWN BUGS](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux/_edit#known-bugs) )
 * zlib version >= 1.2.3  --> http://www.zlib.net/
 * libSDL_mixer, libSDL  --> http://www.libsdl.org/
 * libSQLite3 --> http://sqlite.org/
 * protoc >= 2.3.0 (during build), libprotobuf >= 2.3.0 -> https://github.com/google/protobuf    
-
-    Remark: If compiled with protobuf >= 3.5.0 see [**** KNOWN BUGS](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux/_edit#known-bugs) 
-
 * libmysql++, for official server
 
 ## Get code 
@@ -68,6 +64,5 @@ Binary is left in (./pokerth)
   
 ## KNOWN BUGS 
 * (*) if compiled with GCC 6.x (or above) and QT 5, need to add `QMAKE_CFLAGS_ISYSTEM=""` to qmake command (It seems it's a QT bug: https://bugreports.qt.io/browse/QTBUG-53375)
-* (**) if compiled with boost 1.65+, you must qualify call to `advance` function with `std::` in `gametableimpl.cpp`. See https://github.com/pokerth/pokerth/issues/338 
-* (***) if compiled with boost 1.66+, `non_blocking_io` has been removed. See https://github.com/pokerth/pokerth/issues/338, to correct it. 
-* (****) if compiled with protobuf 3.5.0+, _reserved_ variable is now a reserved keyword. Unfortunately, in `pokerth.proto` there is a variable named _reserved_. So, its name have to be changed. Take a look at [this comment](https://github.com/pokerth/pokerth/issues/339#issuecomment-355838631) or [this gentoo specific comment](https://github.com/pokerth/pokerth/issues/342#issuecomment-381564721) 
+* (**) if compiled with OpenSSL v1.1.X, see [this issue](https://github.com/pokerth/pokerth/issues/359)
+* (***) if compiled with boost 1.70+, see [this issue](https://github.com/pokerth/pokerth/issues/368)
