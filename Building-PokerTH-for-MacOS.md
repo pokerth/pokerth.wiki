@@ -72,7 +72,7 @@ There is a known issue with the Mac build of gsasl - so you have to compile it b
     + check devel-lite folder and copy `SDLmain.h` and `SDLmain.m` to `/Library/Frameworks/SDL.framework/Headers/` replacing the original `SDLmain.h`
 
 ## Get code
-Same as version for [Linux](https://github.com/albmed/pokerth/wiki/Linux#get-code)
+Same as version for [Linux](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux#get-code)
 
 ## Compilation
 Before building, change Mac OS deployment target in every .pro file to your current OSX version (just search for the string ‘QMAKE_MACOSX_DEPLOYMENT_TARGET’ in every .pro file - for Sierra it’s 10.12):
