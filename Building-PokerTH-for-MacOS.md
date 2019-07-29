@@ -23,7 +23,7 @@ Xcode command line tools have to be installed too - but you will be asked 1st ti
 There is a known issue with the Mac build of gsasl - so you have to compile it by yourself from ftp://ftp.gnu.org/gnu/gsasl/ (e.g.:libgsasl-1.8.0.tar.gz), extract it and run next commands: 
 
 ```
-./configure CC="gcc -arch x86_64 -mmacosx-version-min=10.12" --disable-gs2 --disable-gssapi
+./configure CC="gcc -arch x86_64 -mmacosx-version-min=10.7" --disable-gs2 --disable-gssapi
 make
 ```
 
