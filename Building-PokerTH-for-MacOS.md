@@ -54,7 +54,7 @@ qmake CONFIG+="client mac" pokerth.pro
 make
 ```
 
-Execute the batch script `mac_post_make.sh` for integrating the necessary qt frameworks and dylibs to the binary - check if `QT_FW_PATH` and `QT_PLUGIN_PATH` match with your installed qt version - then execute it:
+Execute the bash script `mac_post_make.sh` for integrating the necessary qt frameworks and dylibs to the binary - check if `QT_FW_PATH` and `QT_PLUGIN_PATH` match with your installed qt version - then execute it:
 
 ```
 sh mac_post_make.sh
