@@ -4,7 +4,7 @@ Take your time!
 
 ## Requirements
 * QT 5 for android: (https://www.qt.io/download-open-source/#section-2)
-* Android NDK toolset (https://developer.android.com/ndk/downloads/index.html)
+* Android NDK toolset v11c (https://developer.android.com/ndk/downloads/index.html)
 * JDK v7+ 
 * ant 1.8+
 
@@ -21,7 +21,7 @@ $ ./build-all.sh [NDK_DIRECTORY] ## (eg: ./build-all.sh ~/android/android-ndk-r1
 
 Remarks:  
 * This process could lauch some errors. It's possible one has to manually modify some variables in build-all.sh. Good luck ;) 
-* Important note: ndk versions > r13b do not create a complete toolchain - better use max r13b then
+* Important note: ndk version should be 11c as the cmoss libs builds best with it.
 * If don't have wine installed (https://www.winehq.org/) there are two options:
     * Steps: 
         * Install it ;) 
