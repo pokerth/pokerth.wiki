@@ -7,4 +7,4 @@ The build documentation lives in the repository and is kept up to date there:
 * [docker/](https://github.com/pokerth/pokerth/tree/stable/docker) — Windows, Android and Linux package builds
 * [docs/](https://github.com/pokerth/pokerth/tree/stable/docs) — dedicated server setup, GUI styling, keyboard shortcuts
 
-Questions: https://www.pokerth.net/forum
+Questions: https://www.pokerth.net
