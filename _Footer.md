@@ -1,1 +1,0 @@
-[PokerTH official site ](https://www.pokerth.net/) | [PokerTH Github](https://github.com/pokerth/pokerth)
