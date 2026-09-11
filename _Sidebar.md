@@ -1,6 +1,0 @@
-* [Home](https://github.com/pokerth/pokerth/wiki/)
-* [Building PokerTH](https://github.com/pokerth/pokerth/wiki/Building-PokerTH)
-    * [Linux](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Linux)
-    * [Windows](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Windows)
-    * [Android](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-Android)
-    * [MacOS](https://github.com/pokerth/pokerth/wiki/Building-PokerTH-for-MacOS)
